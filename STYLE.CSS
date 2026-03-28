@@ -1,0 +1,15 @@
+h1{
+    color:blanchedalmond
+}
+a{
+   color:blue 
+}
+a:hover{
+    color:brown
+}
+ul li:nth-child(2){
+    background-color:bisque
+}
+ul li::after{
+    content:"*";
+}
